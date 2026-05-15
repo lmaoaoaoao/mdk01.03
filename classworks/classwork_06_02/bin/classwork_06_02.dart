@@ -3,7 +3,7 @@ import "dart:io";
 import 'dart:math';
 
 
-void main(List<String> arguments) {
+void main() {
   print('Hello world: ${classwork_06_02.calculate()}!');
 
 
@@ -55,6 +55,10 @@ void main(List<String> arguments) {
 
   double c=v>d? v-d : v/d;
   v>d? print(v-d) : print(v/d);
+
+
+
+
 
 
 }
